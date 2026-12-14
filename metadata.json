@@ -1,0 +1,6 @@
+{
+  "name": "Hollow Knight — Hallownest",
+  "description": "Un Metroidvania 2D gothique inspiré de Hollow Knight : combats à l'aiguillon directionnel, pogo, ruée de la cape, Âme, bancs de repos et affrontement du Faux Chevalier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
